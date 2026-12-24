@@ -1,0 +1,8 @@
+outputs/
+lgg-mri-segmentation/
+kaggle_3m/
+*.keras
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+NOTES.md
